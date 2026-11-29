@@ -1033,7 +1033,7 @@ LOGO = r"""
     /:/  /       \:\__\        \::/  /
     \/__/         \/__/         \/__/
 
-    INFO AUTHOR: https://6cxl.lol
+    INFO AUTHOR: https://phandong.lol
     TOOL OBF:    github.com/ktn1703/Neo
 
 """
